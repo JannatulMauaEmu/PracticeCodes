@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Share a Place</title>
+    <link rel="stylesheet" href="assets/styles/app.css" />
+    <script src="assets/scripts/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Share a Place</h1>
+    </header>
+
+    <main>
+      <section id="selected-place">
+        <div id="map">
+          <p>No location selected yet.</p>
+        </div>
+      </section>
+
+      <section id="place-controls">
+        <form id="place-form">
+          <label for="address-input">Address</label>
+          <input id="address-input" type="text" placeholder="Enter an address" />
+          <button type="submit">Search Place</button>
+          <button type="button" id="locate-btn">Use Current Location</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

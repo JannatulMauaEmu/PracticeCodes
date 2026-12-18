@@ -1,0 +1,31 @@
+
+<video controls width="640">
+  <source src="demo.mp4" type="video/mp4" />
+  <p>Your browser does not support HTML5 video. Download the video at <a href="demo.mp4">demo.mp4</a>.</p>
+</video>
+
+<!-- Responsive image format fallback (<picture>) -->
+<picture>
+  <source srcset="hero.avif" type="image/avif" />
+  <source srcset="hero.webp" type="image/webp" />
+  <img src="hero.jpg" alt="Application overview" />
+</picture>
+
+
+
+
+<!-- Fallback content inside <video> if the element or codec isn't supported -->
+<video controls width="640">
+  <source src="walkthrough.mp4" type="video/mp4" />
+  <p>
+    Your browser does not support embedded video. You can
+    <a href="walkthrough.mp4">download the video file</a> instead.
+  </p>
+</video>
+
+<!-- Format fallback chain using <picture> with a universal <img> fallback -->
+<picture>
+  <source srcset="banner.avif" type="image/avif" />
+  <source srcset="banner.webp" type="image/webp" />
+  <img src="banner.jpg" alt="Project architecture diagram" />
+</picture>

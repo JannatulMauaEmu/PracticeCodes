@@ -1,0 +1,19 @@
+.card-list {
+  display: block;
+}
+
+.card-list > * + * {
+  margin-top: 1rem;
+}
+
+@supports (display: grid) {
+  .card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .card-list > * + * {
+    margin-top: 0;
+  }
+}
